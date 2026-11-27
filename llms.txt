@@ -1,0 +1,19 @@
+# field-service-session-rotation-java
+
+> A Java field-service workflow for refresh-token rotation and session revocation.
+
+## What this repository proves
+
+User outcome: A runnable session boundary with a deterministic field-service decision test.
+Use case: session governance
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `POST /v1/auth/session/refresh`
+
+Infrai capabilities used: auth.session.refresh, auth.session.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/fieldservice/FieldServiceWorkflowTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
